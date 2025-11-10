@@ -1,0 +1,45 @@
+// {
+//   "name": "techbazaar-backend",
+//   "version": "1.0.0",
+//   "description": "Backend for TechBazaar eCommerce (MERN)",
+//   "main": "server.js",
+//   "scripts": {
+//     "start": "node server.js",
+//     "dev": "nodemon server.js",
+//     "seed": "node utils/seed.js"
+//   },
+//   "dependencies": {
+//     "bcryptjs": "^2.4.3",
+//     "cors": "^2.8.5",
+//     "dotenv": "^16.0.3",
+//     "express": "^4.18.2",
+//     "jsonwebtoken": "^9.0.0",
+//     "mongoose": "^7.0.3"
+//   },
+//   "devDependencies": {
+//     "nodemon": "^2.0.22"
+//   }
+// }
+
+{
+  "name": "techbazaar-backend",           // Project name
+  "version": "1.0.0",
+  "description": "Backend for TechBazaar eCommerce (MERN)",
+  "main": "server.js",                    // Starting file (entry point)
+  "scripts": {
+    "start": "node server.js",            // Deploy time run command
+    "dev": "nodemon server.js",           // Local development command
+    "seed": "node utils/seed.js"          // For inserting test data
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",                 // For password hashing
+    "cors": "^2.8.5",                     // To allow frontend requests
+    "dotenv": "^16.0.3",                  // For .env file loading
+    "express": "^4.18.2",                 // Web framework
+    "jsonwebtoken": "^9.0.0",             // For auth token
+    "mongoose": "^7.0.3"                  // MongoDB connection
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22"                  // Auto restart server in local dev
+  }
+}
